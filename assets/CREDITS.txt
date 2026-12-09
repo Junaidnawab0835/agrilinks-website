@@ -1,0 +1,22 @@
+Video footage and stills on this site come from Mixkit (https://mixkit.co),
+used under the Mixkit Stock Video Free License (https://mixkit.co/license/#videoFree).
+Each clip's page is https://mixkit.co/free-stock-video/<name>-<id>/
+
+hero.mp4, hero-mobile.mp4, hero-poster.jpg (an edit of four clips)
+  peasant-walking-through-a-wheat-field-38410
+  flying-over-fields-of-crops-being-watered-35854
+  hand-moving-through-golden-wheat-45379
+  sunset-while-a-tractor-works-7734
+
+seed.mp4, seed-poster.jpg        a-person-sowing-a-seed-2851
+card-seeds.*, g-seed.jpg         hands-full-of-grain-in-a-sack-48769
+card-feed.*                      green-plants-slowly-growing-above-the-ground-38373
+card-protect.*, g-protect.jpg    farmer-spreading-pesticide-on-a-tree-4739
+card-advice.*                    clasped-hands-holding-a-sprouting-plant-47063
+g-sowing.jpg                     planting-seeds-in-soil-47080
+g-growth.jpg                     small-seedlings-sprouting-new-shoots-46091
+g-water.jpg                      flying-over-fields-of-crops-being-watered-35854
+g-harvest.jpg, bg-gold.jpg       wheat-field-at-sunrise-17547
+bg-green.jpg                     misty-sunrise-over-green-fields-2120
+
+These are stock clips, not footage of Agrilinks Enterprises or its customers.
